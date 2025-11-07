@@ -37,9 +37,9 @@ WEEKLY_SCHEDULE = {
         "description": "NYC restaurant reviews and food scene"
     },
     3: {  # Thursday
-        "name": "Arts & Culture",
+        "name": "NYC Arts & Culture",
         "api": "article_search",
-        "filter": 'desk:"Culture"',
+        "filter": 'desk:"Culture" AND timesTag.location:"New York City"',
         "description": "Theater, museums, and cultural events"
     },
     4: {  # Friday
